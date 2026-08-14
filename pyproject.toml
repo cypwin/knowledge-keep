@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "knowledge-keep"
+version = "0.0.1"
+description = "A tiered episodic memory store for AI agents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "cypwin" }]
+keywords = ["ai-agents", "claude-code", "agent-infrastructure"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/cypwin"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/knowledge_keep"]
